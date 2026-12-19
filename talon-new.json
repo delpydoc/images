@@ -1,0 +1,9 @@
+{
+  "name": "TALON",
+  "symbol": "TALON",
+  "decimals": "9",
+  "image": "https://raw.githubusercontent.com/delpydoc/images/6be5312a519dfef6b20c6ddac0c3693297c7584c/talon-logo.png",
+  "description": "The TONBINGO ecosystem's utility token on the TON blockchain",
+  "social": ["https://t.me/tonbingonews", "https://t.me/tonbingoworld", "https://youtube.com/@tonbingo"],
+  "websites": ["https://taloncoin.io/", "https://tonbingo.com/"]
+}
